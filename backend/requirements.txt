@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+youtube-transcript-api
+yt-dlp
+zeyrek
+google-generativeai
+pydantic
+python-dotenv
+scikit-learn
+datasets
+pandas
+tqdm

@@ -1,0 +1,57 @@
+{
+  "hisse_kodlari": [
+    "THYAO", "SASA", "EREGL", "ASELS", "GARAN", "AKBNK", "YKBNK", "ISCTR",
+    "KCHOL", "SAHOL", "TUPRS", "PETKM", "BIMAS", "ARCLK", "TOASO", "FROTO",
+    "TCELL", "TAVHL", "EKGYO", "ENKAI", "KOZAL", "KOZAA", "SISE", "DOHOL",
+    "HEKTS", "MGROS", "VESTL", "OYAKC", "PGSUS", "TTKOM", "GUBRF", "SOKM",
+    "KRDMD", "AEFES", "OTKAR", "BRYAT", "GESAN", "KONTR", "CIMSA", "AKSEN",
+    "ALARK", "ULKER", "ISGYO", "LOGO", "ANHYT", "ENJSA", "ODAS", "DOAS",
+    "TSKB", "HALKB", "VAKBN", "SKBNK", "KLBNK", "ALBRK", "QNBFB", "ICBCT",
+    "TTRAK", "AYGAZ", "EGEEN", "BUCIM", "ALKIM", "BRISA", "CEMTS", "SARKY",
+    "MPARK", "QUAGR", "BTCIM", "AKCNS", "VESBE", "NETAS", "CEMAS", "KORDS",
+    "ADEL", "AGHOL", "AKSA", "BAGFS", "BANVT", "BERA", "CCOLA", "DEVA",
+    "ECILC", "ERBOS", "GEDZA", "GOODY", "GOLTS", "GLYHO", "IPEKE", "IZMDC",
+    "JANTS", "KARTN", "KENT", "KLMSN", "KUTPO", "MAVI", "NUHCM", "PARSN",
+    "PRKME", "SELEC", "SMRTG", "TATGD", "TKFEN", "TMSN", "TURSG", "ZOREN"
+  ],
+
+  "teknik_terimler": [
+    "destek", "direnç", "hacim", "trend", "kırılım", "formasyonu", "formasyon",
+    "al sinyali", "sat sinyali", "stop loss", "take profit", "kar al",
+    "zarar kes", "boğa", "ayı", "bullish", "bearish", "yükseliş", "düşüş",
+    "rally", "ralli", "konsolidasyon", "toparlanma", "geri çekilme", "düzeltme",
+    "aşırı alım", "aşırı satım", "momentum", "volatilite", "oynaklık",
+    "kaldıraç", "leverage", "long", "short", "pozisyon", "lot", "emir",
+    "piyasa emri", "limit emir", "açığa satış", "taban", "tavan",
+    "kapanış", "açılış", "seans", "devre kesici"
+  ],
+
+  "teknik_indikatorler": [
+    "RSI", "MACD", "EMA", "SMA", "fibonacci", "bollinger", "stochastic",
+    "ichimoku", "parabolic", "SAR", "ATR", "ADX", "CCI", "OBV",
+    "williams", "moving average", "hareketli ortalama", "üssel ortalama",
+    "basit ortalama", "osilatör", "gösterge", "indikatör"
+  ],
+
+  "finansal_metrikler": [
+    "F/K", "PD/DD", "temettü", "bedelsiz", "sermaye artırımı", "kar payı",
+    "bilanço", "gelir tablosu", "FAVÖK", "EBITDA", "net kar", "brüt kar",
+    "ciro", "hasılat", "özsermaye", "borç", "nakit akışı", "değerleme",
+    "piyasa değeri", "defter değeri", "hisse başına kar", "EPS",
+    "fiyat kazanç", "getiri", "verim", "marj", "kar marjı"
+  ],
+
+  "endeksler": [
+    "BIST100", "BIST30", "XU100", "XU030", "VIOP", "BIST50",
+    "XBANK", "XUSIN", "XHOLD", "XTEKS", "XGIDA", "XUTEK", "XKMYA",
+    "XMANA", "XTRZM", "XELKT", "XILTM", "XSGRT", "XMESY", "XKAGT"
+  ],
+
+  "genel_finans_terimleri": [
+    "borsa", "hisse", "hisse senedi", "pay", "yatırım", "portföy",
+    "fon", "endeks", "piyasa", "döviz", "dolar", "euro", "altın",
+    "faiz", "enflasyon", "merkez bankası", "TCMB", "SPK", "KAP",
+    "halka arz", "IPO", "tahvil", "bono", "eurobond", "swap",
+    "opsiyon", "vadeli", "spot", "arbitraj", "hedge", "risk"
+  ]
+}
